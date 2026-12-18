@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Natija</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body style="height: auto; min-height: 100vh; background: #eef2f7;">
+
+    <div class="container" style="max-width: 600px; text-align: center; margin-top: 50px;">
+        <h1 style="color: #2c3e50;">Test Yakunlandi!</h1>
+
+        <div style="font-size: 24px; margin: 20px 0;">
+            Hurmatli <strong style="color: #3498db;">{{ result.name }}</strong>
+        </div>
+
+        <div
+            style="background: white; padding: 20px; border-radius: 10px; border: 1px solid #ddd; display: inline-block; min-width: 200px;">
+            <div style="font-size: 18px; color: #777;">To'plangan Ball</div>
+            <div style="font-size: 48px; color: #27ae60; font-weight: bold;">{{ result.total_score }}</div>
+            <div style="font-size: 16px; color: #555;">Maksimal: {{ result.max_score }}</div>
+        </div>
+
+        <!-- Batafsil hisobot olib tashlandi (Foydalanuvchi so'rovi) -->
+        <!-- 
+        <h3>Batafsil Hisobot</h3>
+        <div style="display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-top: 20px;">
+             ...
+        </div> 
+        -->
+
+        <br><br>
+        <p style="color: #777;">Natijangiz saqlandi. O'qituvchiga murojaat qilishingiz mumkin.</p>
+
+        <br>
+        <a href="/" class="btn btn-primary" style="text-decoration: none;">🏠 Bosh Sahifaga Qaytish</a>
+    </div>
+
+</body>
+
+</html>

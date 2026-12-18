@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+    <div class="container" style="max-width: 900px;">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 30px;">
+            <h1>⚙️ Boshqaruv Paneli</h1>
+            <a href="/logout" class="btn btn-danger" style="font-size: 14px;">Chiqish</a>
+        </div>
+
+        <!-- Yangi test yaratish -->
+        <div
+            style="background: #f8f9fa; padding: 20px; border-radius: 8px; border: 1px solid #ddd; margin-bottom: 30px;">
+            <h3>➕ Yangi Test Yaratish</h3>
+            <form action="/admin/create" method="POST" style="display: flex; gap: 10px;">
+                <input type="text" name="test_name" placeholder="Masalan: 9-sinf Fizika" required style="flex: 1;">
+                <button class="btn btn-success">Yaratish</button>
+            </form>
+        </div>
+
+        <h3>Mavjud Testlar:</h3>
+
+        <div class="test-list">
+            {% for test in tests %}
+            <div
+                style="background: white; border: 1px solid #ddd; padding: 20px; margin-bottom: 10px; border-radius: 8px; display: flex; justify-content: space-between; align-items: center;">
+                <div>
+                    <strong style="font-size: 18px;">{{ test.name }}</strong>
+                    <div style="color: #666; font-size: 14px; margin-top: 5px;">
+                        Savollar: {{ test.questions|length }} ta | PDF: {{ 'Bor' if test.test_file else 'Yo\'q' }}
+                    </div>
+                </div>
+                <div style="display: flex; align-items: center; gap: 15px;">
+                    <!-- Visibility Toggle -->
+                    <label style="display: flex; align-items: center; gap: 5px; cursor: pointer; background: #eee; padding: 5px 10px; border-radius: 4px; font-size: 14px;">
+                        <input type="checkbox" 
+                               onchange="toggleVisibility('{{ test.id }}', this)" 
+                               {% if test.get('visible', True) %}checked{% endif %}>
+                        <span>Ko'rinish</span>
+                    </label>
+
+                    <a href="/admin/edit/{{ test.id }}" class="btn btn-primary" style="margin-right: 5px;">⚙️ Tahrirlash
+                        / Natijalar</a>
+
+                    <form action="/admin/delete_test/{{ test.id }}" method="POST" style="display: inline;"
+                        onsubmit="return confirm('O\'chirilsinmi?')">
+                        <button class="btn btn-danger">🗑️ O'chirish</button>
+                    </form>
+                </div>
+            </div>
+            {% else %}
+            <p>Testlar yo'q.</p>
+            {% endfor %}
+        </div>
+    </div>
+
+    <script>
+        function toggleVisibility(testId, checkbox) {
+            checkbox.disabled = true;
+            fetch(`/admin/toggle_visibility/${testId}`, {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json'
+                }
+            })
+            .then(response => response.json())
+            .then(data => {
+                if (data.status === 'ok') {
+                    console.log('Visibility updated:', data.visible);
+                } else {
+                    alert('Xatolik yuz berdi!');
+                    checkbox.checked = !checkbox.checked;
+                }
+            })
+            .catch(error => {
+                console.error('Error:', error);
+                alert('Server bilan bog\'lanishda xato!');
+                checkbox.checked = !checkbox.checked;
+            })
+            .finally(() => {
+                checkbox.disabled = false;
+            });
+        }
+    </script>
+</body>
+
+</html>

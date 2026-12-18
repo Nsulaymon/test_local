@@ -1,0 +1,238 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f2f5;
+    color: #333;
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Umumiy Konteynerlar */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 20px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.full-screen {
+    display: flex;
+    flex: 1;
+    overflow: hidden;
+}
+
+/* Split Screen (O'quvchi) */
+.left-panel {
+    flex: 7;
+    /* 70% */
+    border-right: 2px solid #ddd;
+    background: #555;
+    /* PDF foni */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.right-panel {
+    flex: 3;
+    /* 30% */
+    background: white;
+    padding: 20px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+/* Javoblar Matritsasi (Vertical List) */
+.answer-sheet {
+    display: grid;
+    grid-template-columns: 40px 1fr;
+    gap: 10px;
+    align-items: center;
+    margin-bottom: 10px;
+    padding: 10px;
+    background: #f9f9f9;
+    border-radius: 6px;
+    border: 1px solid #eee;
+}
+
+.q-number {
+    font-weight: bold;
+    font-size: 18px;
+    color: #2c3e50;
+    text-align: center;
+}
+
+.options-row {
+    display: flex;
+    justify-content: space-around;
+}
+
+.option-btn {
+    display: inline-block;
+}
+
+.option-btn input[type="radio"] {
+    display: none;
+}
+
+.option-btn span {
+    display: inline-block;
+    width: 35px;
+    height: 35px;
+    line-height: 35px;
+    text-align: center;
+    border: 2px solid #ddd;
+    border-radius: 50%;
+    cursor: pointer;
+    font-weight: bold;
+    color: #555;
+    transition: all 0.2s;
+}
+
+.option-btn input[type="radio"]:checked+span {
+    background-color: #3498db;
+    color: white;
+    border-color: #3498db;
+}
+
+/* Admin Panel & Matrix Editor */
+.config-section {
+    background: #f8f9fa;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 30px;
+    border: 1px solid #e9ecef;
+}
+
+.matrix-editor {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 20px;
+    overflow-x: auto;
+    padding-bottom: 10px;
+}
+
+.matrix-col {
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 10px;
+    width: 60px;
+    text-align: center;
+    flex-shrink: 0;
+}
+
+.matrix-col .num {
+    font-weight: bold;
+    margin-bottom: 5px;
+    display: block;
+    background: #2c3e50;
+    color: white;
+    border-radius: 4px;
+    padding: 2px 0;
+}
+
+.matrix-col select,
+.matrix-col input {
+    width: 100%;
+    margin-top: 5px;
+    padding: 2px;
+    text-align: center;
+}
+
+/* Result Matrix (Statistika) */
+.result-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+
+.res-item {
+    width: 30px;
+    height: 30px;
+    font-size: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 4px;
+    color: white;
+    font-weight: bold;
+    cursor: help;
+}
+
+.res-correct {
+    background-color: #27ae60;
+}
+
+.res-wrong {
+    background-color: #e74c3c;
+}
+
+/* Buttons & Inputs */
+.btn {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.btn-primary {
+    background-color: #3498db;
+    color: white;
+}
+
+.btn-success {
+    background-color: #27ae60;
+    color: white;
+}
+
+.btn-danger {
+    background-color: #e74c3c;
+    color: white;
+}
+
+.btn:hover {
+    opacity: 0.9;
+}
+
+input[type="text"],
+input[type="number"] {
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}

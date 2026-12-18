@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Ishlash</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body style="overflow: hidden;"> <!-- Butun sahifa scroll bo'lmasligi uchun -->
+
+    <!-- HEADER -->
+    <div
+        style="background: #2c3e50; color: white; padding: 10px 20px; display: flex; justify-content: space-between; align-items: center; height: 50px;">
+        <h2 style="margin: 0;">🎓 Test Tizimi</h2>
+        <div>
+            <!-- Ism kiritish inputi forma ichida bo'ladi -->
+        </div>
+    </div>
+
+    <div class="full-screen">
+        <!-- CHAP: PDF Viewer -->
+        <div class="left-panel">
+            {% if test_file %}
+            <iframe src="/{{ test_file }}" type="application/pdf">
+                Brauzeringiz PDF ni ocholmaydi. <a href="/{{ test_file }}">Yuklab olish</a>
+            </iframe>
+            {% else %}
+            <div style="color: white; text-align: center;">
+                <h3>⚠️ Hozircha test fayli yuklanmagan.</h3>
+                <p>O'qituvchi hali test faylini yuklamagan.</p>
+            </div>
+            {% endif %}
+        </div>
+
+        <!-- O'NG: Javoblar Varaqasi -->
+        <div class="right-panel">
+            <h3 style="text-align: center; margin-top: 0;">Javoblar Varaqasi</h3>
+
+            <form action="/submit" method="POST">
+
+                <div style="margin-bottom: 20px;">
+                    <label>F.I.SH (Ism Familiya):</label>
+                    <input type="text" name="name" required placeholder="Ismingizni yozing..."
+                        style="width: 100%; border: 2px solid #3498db;">
+                </div>
+
+                <div class="questions-list">
+                    {% for q in questions %}
+                    <div class="answer-sheet">
+                        <div class="q-number">{{ q.id }}</div>
+                        <div class="options-row">
+                            <label class="option-btn">
+                                <input type="radio" name="q_{{ q.id }}" value="A" required>
+                                <span>A</span>
+                            </label>
+                            <label class="option-btn">
+                                <input type="radio" name="q_{{ q.id }}" value="B">
+                                <span>B</span>
+                            </label>
+                            <label class="option-btn">
+                                <input type="radio" name="q_{{ q.id }}" value="C">
+                                <span>C</span>
+                            </label>
+                            <label class="option-btn">
+                                <input type="radio" name="q_{{ q.id }}" value="D">
+                                <span>D</span>
+                            </label>
+                        </div>
+                    </div>
+                    {% else %}
+                    <p style="text-align: center; color: #777;">Savollar mavjud emas.</p>
+                    {% endfor %}
+                </div>
+
+                <button type="submit" class="btn btn-success" style="width: 100%; margin-top: 20px; padding: 15px;">🏁
+                    Testni Yakunlash</button>
+            </form>
+        </div>
+    </div>
+
+</body>
+
+</html>

@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <style>
+        .admin-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .tab-btn {
+            background: none;
+            border: none;
+            font-size: 18px;
+            padding: 10px;
+            cursor: pointer;
+            border-bottom: 3px solid transparent;
+        }
+
+        .tab-btn.active {
+            border-bottom-color: #3498db;
+            color: #3498db;
+            font-weight: bold;
+        }
+
+        .tab-content {
+            display: none;
+        }
+
+        .tab-content.active {
+            display: block;
+        }
+
+        /* O'chirish tugmasi */
+        .btn-delete {
+            background-color: #e74c3c;
+            color: white;
+            border: none;
+            padding: 5px 10px;
+            font-size: 12px;
+            cursor: pointer;
+            border-radius: 4px;
+        }
+
+        /* PRINT STYLES - Bosib chiqarish uchun */
+        @media print {
+            .no-print {
+                display: none !important;
+            }
+
+            /* Keraksiz narsalarni yashirish */
+            .container {
+                width: 100%;
+                max-width: none;
+                box-shadow: none;
+                padding: 0;
+                margin: 0;
+            }
+
+            body {
+                background-color: white;
+                padding: 0;
+            }
+
+            table {
+                font-size: 11px;
+                width: 100%;
+            }
+
+            th,
+            td {
+                padding: 4px !important;
+                border: 1px solid #000;
+            }
+
+            th {
+                background-color: #ddd !important;
+                -webkit-print-color-adjust: exact;
+            }
+
+            h1,
+            h3 {
+                margin: 5px 0;
+                font-size: 16pt;
+            }
+
+            /* Matritsani ixchamlash */
+            .result-grid {
+                gap: 2px;
+            }
+
+            .res-item {
+                width: 16px;
+                height: 16px;
+                font-size: 9px;
+                border-radius: 2px;
+                -webkit-print-color-adjust: exact;
+                /* Ranglarni chiqarish uchun */
+                color: black;
+            }
+
+            .res-correct {
+                background-color: #ddd;
+                font-weight: bold;
+            }
+
+            /* Yashil rang printerda ko'p kraska yeydi, oq-qora uchun */
+            .res-wrong {
+                background-color: #333;
+                color: white;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="admin-header no-print">
+            <h1>⚙️ Admin Panel</h1>
+            <div>
+                <a href="/" target="_blank" class="btn btn-primary">Saytni Ko'rish</a>
+            </div>
+        </div>
+
+        <div class="no-print">
+            <button class="tab-btn active" onclick="openTab('settings')">Sozlamalar</button>
+            <button class="tab-btn" onclick="openTab('results')">Natijalar</button>
+        </div>
+        <hr class="no-print">
+
+        <!-- SOZLAMALAR (Printda ko'rinmaydi) -->
+        <div id="settings" class="tab-content active no-print">
+            <div class="config-section">
+                <h3>1. Test Faylini Yuklash (PDF)</h3>
+                <form action="/admin/save_config" method="POST" enctype="multipart/form-data" id="configForm">
+                    <div style="margin-bottom: 15px;">
+                        <input type="file" name="pdf_file" accept=".pdf">
+                        {% if config.test_file %}
+                        <span style="color: green; margin-left: 10px;">✅ Hozirgi fayl: <a href="/{{ config.test_file }}"
+                                target="_blank">Ko'rish</a></span>
+                        {% else %}
+                        <span style="color: red;">❌ Fayl yuklanmagan</span>
+                        {% endif %}
+                    </div>
+
+                    <h3>2. Kalitlarni Kiritish</h3>
+                    <div style="margin-bottom: 10px;">
+                        <label>Savollar soni:</label>
+                        <input type="number" id="qCount"
+                            value="{{ config.questions|length if config.questions else 10 }}" min="1" max="100"
+                            style="width: 60px;">
+                        <button type="button" class="btn btn-primary" onclick="generateMatrix()">Matritsani
+                            Yaratish</button>
+                    </div>
+
+                    <div id="matrixContainer" class="matrix-editor">
+                        <!-- JS orqali to'ldiriladi -->
+                    </div>
+
+                    <input type="hidden" name="questions_json" id="questionsJson">
+
+                    <div style="margin-top: 20px;">
+                        <button type="button" onclick="saveForm()" class="btn btn-success"
+                            style="width: 100%; padding: 15px;">💾 Barcha Sozlamalarni Saqlash</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <!-- NATIJALAR -->
+        <div id="results" class="tab-content">
+            <div style="display: flex; justify-content: space-between; margin-bottom: 15px;" class="no-print">
+                <h3>📊 O'quvchilar Natijalari</h3>
+                <div>
+                    <button class="btn btn-primary" onclick="window.print()">🖨️ Chop etish</button>
+                    <form action="/admin/clear_results" method="POST" style="display:inline;"
+                        onsubmit="return confirm('Hamma natijalar o\'chib ketadi! Rostdan ham o\'chirmoqchimisiz?')">
+                        <button class="btn btn-danger">Tozalash</button>
+                    </form>
+                </div>
+            </div>
+
+            <table style="width: 100%; border-collapse: collapse;">
+                <thead>
+                    <tr style="background: #2c3e50; color: white;">
+                        <th style="padding: 5px;">№</th>
+                        <th style="padding: 5px;">Vaqt</th>
+                        <th style="padding: 5px;">Ism</th>
+                        <th style="padding: 5px;">Ball</th>
+                        <th style="padding: 5px;">Batafsil</th>
+                        <th style="padding: 5px;" class="no-print">Amal</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Teskari tartibda aylantiramiz, shunda yangilar tepada bo'ladi -->
+                    <!-- range(start, stop, step) -->
+                    {% for i in range(results|length - 1, -1, -1) %}
+                    {% set res = results[i] %}
+                    <tr style="border-bottom: 1px solid #ddd;">
+                        <td style="text-align: center;">{{ i + 1 }}</td>
+                        <td style="font-size: 14px;">{{ res.timestamp.split(' ')[1] }}</td> <!-- Faqat soat -->
+                        <td style="font-weight: bold; font-size: 14px;">{{ res.name }}</td>
+                        <td style="text-align: center; font-weight: bold;">{{ res.total_score }}</td>
+                        <td>
+                            <div class="result-grid">
+                                {% for qid, detail in res.details.items() %}
+                                <div class="res-item {{ 'res-correct' if detail.is_correct else 'res-wrong' }}">
+                                    <!-- Printda faqat rang yoki belgi ko'rinadi, ichida raqam bo'lsa ham mayli -->
+                                    {{ qid }}
+                                </div>
+                                {% endfor %}
+                            </div>
+                        </td>
+                        <td class="no-print" style="text-align: center;">
+                            <form action="/admin/delete_result/{{ i }}" method="POST"
+                                onsubmit="return confirm('O\'chirilsinmi?')">
+                                <button class="btn-delete">X</button>
+                            </form>
+                        </td>
+                    </tr>
+                    {% else %}
+                    <tr>
+                        <td colspan="6" style="text-align: center; padding: 20px;">Natijalar yo'q</td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <script>
+        function openTab(tabName) {
+            document.querySelectorAll('.tab-content').forEach(el => {
+                if (!el.classList.contains('no-print')) el.classList.remove('active'); // Printdagiga tegmaymiz
+                else el.classList.remove('active');
+            });
+            document.getElementById(tabName).classList.add('active');
+
+            // Tab button style
+            document.querySelectorAll('.tab-btn').forEach(el => el.classList.remove('active'));
+            if (event) event.target.classList.add('active');
+        }
+
+        const currentQuestions = {{ config.questions | tojson }};
+
+        function generateMatrix() {
+            const count = document.getElementById('qCount').value;
+            const container = document.getElementById('matrixContainer');
+            container.innerHTML = '';
+
+            for (let i = 1; i <= count; i++) {
+                let existing = currentQuestions.find(q => q.id == i);
+                let correct = existing ? existing.correct : 'A';
+                let points = existing ? existing.points : 5;
+
+                const div = document.createElement('div');
+                div.className = 'matrix-col';
+                div.innerHTML = `
+                    <span class="num">${i}</span>
+                    <select class="q-correct">
+                        <option value="A" ${correct == 'A' ? 'selected' : ''}>A</option>
+                        <option value="B" ${correct == 'B' ? 'selected' : ''}>B</option>
+                        <option value="C" ${correct == 'C' ? 'selected' : ''}>C</option>
+                        <option value="D" ${correct == 'D' ? 'selected' : ''}>D</option>
+                    </select>
+                    <input type="number" class="q-points" value="${points}" step="0.5">
+                `;
+                container.appendChild(div);
+            }
+        }
+
+        function saveForm() {
+            const cols = document.querySelectorAll('.matrix-col');
+            const questions = [];
+
+            cols.forEach((col, index) => {
+                questions.push({
+                    id: index + 1,
+                    correct: col.querySelector('.q-correct').value,
+                    points: parseFloat(col.querySelector('.q-points').value)
+                });
+            });
+
+            document.getElementById('questionsJson').value = JSON.stringify(questions);
+            document.getElementById('configForm').submit();
+        }
+
+        window.onload = function () {
+            generateMatrix();
+            // Default tab
+            openTab('settings');
+        };
+    </script>
+</body>
+
+</html>

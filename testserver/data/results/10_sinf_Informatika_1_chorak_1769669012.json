@@ -1,0 +1,2459 @@
+[
+    {
+        "id": "f50ecc5a-4fbb-4964-8e1e-cdc8c130b855",
+        "test_id": "1769669012",
+        "test_name": "10-sinf Informatika 1- chorak",
+        "name": "CHORIYEVA MOHICHEHRA",
+        "class_name": "10-B",
+        "timestamp": "2026-02-02 11:35",
+        "total_score": 36.0,
+        "max_score": 39.99999999999999,
+        "details": {
+            "1": {
+                "user_answer": "C",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "2": {
+                "user_answer": "A",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "3": {
+                "user_answer": "B",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "4": {
+                "user_answer": "B",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "5": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "B"
+            },
+            "6": {
+                "user_answer": "B",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "7": {
+                "user_answer": "C",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "8": {
+                "user_answer": "D",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "9": {
+                "user_answer": "A",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "10": {
+                "user_answer": "B",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "11": {
+                "user_answer": "D",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "B"
+            },
+            "12": {
+                "user_answer": "C",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "13": {
+                "user_answer": "A",
+                "points": 5.0,
+                "earned": 5.0,
+                "is_correct": true,
+                "type": "M"
+            },
+            "14": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "B"
+            },
+            "15": {
+                "user_answer": "D",
+                "points": 5.0,
+                "earned": 5.0,
+                "is_correct": true,
+                "type": "M"
+            }
+        }
+    },
+    {
+        "id": "001a72cf-873d-46d6-84c8-a50bd374f57b",
+        "test_id": "1769669012",
+        "test_name": "10-sinf Informatika 1- chorak",
+        "name": "QO'SHOQOVA DILFUZA",
+        "class_name": "10-A",
+        "timestamp": "2026-02-02 11:56",
+        "total_score": 35.0,
+        "max_score": 39.99999999999999,
+        "details": {
+            "1": {
+                "user_answer": "C",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "2": {
+                "user_answer": "A",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "3": {
+                "user_answer": "B",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "4": {
+                "user_answer": "B",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "5": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "B"
+            },
+            "6": {
+                "user_answer": "B",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "7": {
+                "user_answer": "C",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "8": {
+                "user_answer": "D",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "9": {
+                "user_answer": "A",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "10": {
+                "user_answer": "B",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "11": {
+                "user_answer": "D",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "B"
+            },
+            "12": {
+                "user_answer": "C",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "13": {
+                "user_answer": "A",
+                "points": 5.0,
+                "earned": 5.0,
+                "is_correct": true,
+                "type": "M"
+            },
+            "14": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "B"
+            },
+            "15": {
+                "user_answer": "C",
+                "points": 5.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "M"
+            }
+        }
+    },
+    {
+        "id": "ab11dae1-3954-4be6-93e8-30ee0867cedd",
+        "test_id": "1769669012",
+        "test_name": "10-sinf Informatika 1- chorak",
+        "name": "RAMAZONOV MURODBEK",
+        "class_name": "10-A",
+        "timestamp": "2026-02-02 11:56",
+        "total_score": 36.0,
+        "max_score": 39.99999999999999,
+        "details": {
+            "1": {
+                "user_answer": "C",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "2": {
+                "user_answer": "A",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "3": {
+                "user_answer": "B",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "4": {
+                "user_answer": "B",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "5": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "B"
+            },
+            "6": {
+                "user_answer": "B",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "7": {
+                "user_answer": "C",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "8": {
+                "user_answer": "D",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "9": {
+                "user_answer": "A",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "10": {
+                "user_answer": "B",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "11": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "B"
+            },
+            "12": {
+                "user_answer": "C",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "13": {
+                "user_answer": "A",
+                "points": 5.0,
+                "earned": 5.0,
+                "is_correct": true,
+                "type": "M"
+            },
+            "14": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "B"
+            },
+            "15": {
+                "user_answer": "D",
+                "points": 5.0,
+                "earned": 5.0,
+                "is_correct": true,
+                "type": "M"
+            }
+        }
+    },
+    {
+        "id": "804dd261-bc2d-4c76-aa28-a0322ad8c76a",
+        "test_id": "1769669012",
+        "test_name": "10-sinf Informatika 1- chorak",
+        "name": "OLTIBOYEVA MEHRIBON ",
+        "class_name": "10-A",
+        "timestamp": "2026-02-02 11:57",
+        "total_score": 35.0,
+        "max_score": 39.99999999999999,
+        "details": {
+            "1": {
+                "user_answer": "C",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "2": {
+                "user_answer": "A",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "3": {
+                "user_answer": "B",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "4": {
+                "user_answer": "B",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "5": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "B"
+            },
+            "6": {
+                "user_answer": "B",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "7": {
+                "user_answer": "C",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "8": {
+                "user_answer": "D",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "9": {
+                "user_answer": "A",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "10": {
+                "user_answer": "B",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "11": {
+                "user_answer": "D",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "B"
+            },
+            "12": {
+                "user_answer": "C",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "13": {
+                "user_answer": "A",
+                "points": 5.0,
+                "earned": 5.0,
+                "is_correct": true,
+                "type": "M"
+            },
+            "14": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "B"
+            },
+            "15": {
+                "user_answer": "B",
+                "points": 5.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "M"
+            }
+        }
+    },
+    {
+        "id": "574e4936-d293-47e8-9059-5c2db1fb0d9c",
+        "test_id": "1769669012",
+        "test_name": "10-sinf Informatika 1- chorak",
+        "name": "USMONOVA RAYHONA ",
+        "class_name": "10-A",
+        "timestamp": "2026-02-02 11:58",
+        "total_score": 36.0,
+        "max_score": 39.99999999999999,
+        "details": {
+            "1": {
+                "user_answer": "C",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "2": {
+                "user_answer": "A",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "3": {
+                "user_answer": "B",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "4": {
+                "user_answer": "B",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "5": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "B"
+            },
+            "6": {
+                "user_answer": "B",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "7": {
+                "user_answer": "C",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "8": {
+                "user_answer": "D",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "9": {
+                "user_answer": "A",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "10": {
+                "user_answer": "B",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "11": {
+                "user_answer": "D",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "B"
+            },
+            "12": {
+                "user_answer": "C",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "13": {
+                "user_answer": "A",
+                "points": 5.0,
+                "earned": 5.0,
+                "is_correct": true,
+                "type": "M"
+            },
+            "14": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "B"
+            },
+            "15": {
+                "user_answer": "D",
+                "points": 5.0,
+                "earned": 5.0,
+                "is_correct": true,
+                "type": "M"
+            }
+        }
+    },
+    {
+        "id": "03d4ba50-248c-4838-b4ea-48eacf150467",
+        "test_id": "1769669012",
+        "test_name": "10-sinf Informatika 1- chorak",
+        "name": "QORJOVOV ASILBEK",
+        "class_name": "10-A",
+        "timestamp": "2026-02-02 11:58",
+        "total_score": 35.0,
+        "max_score": 39.99999999999999,
+        "details": {
+            "1": {
+                "user_answer": "C",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "2": {
+                "user_answer": "A",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "3": {
+                "user_answer": "B",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "4": {
+                "user_answer": "B",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "5": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "B"
+            },
+            "6": {
+                "user_answer": "B",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "7": {
+                "user_answer": "C",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "8": {
+                "user_answer": "D",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "9": {
+                "user_answer": "A",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "10": {
+                "user_answer": "B",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "11": {
+                "user_answer": "D",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "B"
+            },
+            "12": {
+                "user_answer": "C",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "13": {
+                "user_answer": "A",
+                "points": 5.0,
+                "earned": 5.0,
+                "is_correct": true,
+                "type": "M"
+            },
+            "14": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "B"
+            },
+            "15": {
+                "user_answer": "B",
+                "points": 5.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "M"
+            }
+        }
+    },
+    {
+        "id": "53207bc3-6910-4fe8-b060-eac35bed13dd",
+        "test_id": "1769669012",
+        "test_name": "10-sinf Informatika 1- chorak",
+        "name": "RUSTAMOVA LOBAR",
+        "class_name": "10-A",
+        "timestamp": "2026-02-02 11:58",
+        "total_score": 36.0,
+        "max_score": 39.99999999999999,
+        "details": {
+            "1": {
+                "user_answer": "C",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "2": {
+                "user_answer": "A",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "3": {
+                "user_answer": "B",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "4": {
+                "user_answer": "B",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "5": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "B"
+            },
+            "6": {
+                "user_answer": "B",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "7": {
+                "user_answer": "C",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "8": {
+                "user_answer": "D",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "9": {
+                "user_answer": "A",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "10": {
+                "user_answer": "B",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "11": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "B"
+            },
+            "12": {
+                "user_answer": "C",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "13": {
+                "user_answer": "A",
+                "points": 5.0,
+                "earned": 5.0,
+                "is_correct": true,
+                "type": "M"
+            },
+            "14": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "B"
+            },
+            "15": {
+                "user_answer": "D",
+                "points": 5.0,
+                "earned": 5.0,
+                "is_correct": true,
+                "type": "M"
+            }
+        }
+    },
+    {
+        "id": "415f340d-f7a3-42ff-91e7-1380ad1f2d56",
+        "test_id": "1769669012",
+        "test_name": "10-sinf Informatika 1- chorak",
+        "name": "SHODIYEVA SHIRIN",
+        "class_name": "10-A",
+        "timestamp": "2026-02-02 11:58",
+        "total_score": 36.0,
+        "max_score": 39.99999999999999,
+        "details": {
+            "1": {
+                "user_answer": "C",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "2": {
+                "user_answer": "A",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "3": {
+                "user_answer": "B",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "4": {
+                "user_answer": "B",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "5": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "B"
+            },
+            "6": {
+                "user_answer": "B",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "7": {
+                "user_answer": "C",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "8": {
+                "user_answer": "D",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "9": {
+                "user_answer": "A",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "10": {
+                "user_answer": "B",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "11": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "B"
+            },
+            "12": {
+                "user_answer": "C",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "13": {
+                "user_answer": "A",
+                "points": 5.0,
+                "earned": 5.0,
+                "is_correct": true,
+                "type": "M"
+            },
+            "14": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "B"
+            },
+            "15": {
+                "user_answer": "D",
+                "points": 5.0,
+                "earned": 5.0,
+                "is_correct": true,
+                "type": "M"
+            }
+        }
+    },
+    {
+        "id": "f04d293b-d6eb-48c3-869c-ef3416f8ce13",
+        "test_id": "1769669012",
+        "test_name": "10-sinf Informatika 1- chorak",
+        "name": "RAIMNAZAROV ULUG'BEK ",
+        "class_name": "10-A",
+        "timestamp": "2026-02-02 11:59",
+        "total_score": 36.0,
+        "max_score": 39.99999999999999,
+        "details": {
+            "1": {
+                "user_answer": "C",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "2": {
+                "user_answer": "A",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "3": {
+                "user_answer": "B",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "4": {
+                "user_answer": "B",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "5": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "B"
+            },
+            "6": {
+                "user_answer": "B",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "7": {
+                "user_answer": "C",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "8": {
+                "user_answer": "D",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "9": {
+                "user_answer": "A",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "10": {
+                "user_answer": "B",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "11": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "B"
+            },
+            "12": {
+                "user_answer": "C",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "13": {
+                "user_answer": "A",
+                "points": 5.0,
+                "earned": 5.0,
+                "is_correct": true,
+                "type": "M"
+            },
+            "14": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "B"
+            },
+            "15": {
+                "user_answer": "D",
+                "points": 5.0,
+                "earned": 5.0,
+                "is_correct": true,
+                "type": "M"
+            }
+        }
+    },
+    {
+        "id": "7ad88292-df0a-4785-9b3e-2def73af6f2d",
+        "test_id": "1769669012",
+        "test_name": "10-sinf Informatika 1- chorak",
+        "name": "QURASHEVA CHAROS",
+        "class_name": "10-A",
+        "timestamp": "2026-02-02 11:59",
+        "total_score": 34.0,
+        "max_score": 39.99999999999999,
+        "details": {
+            "1": {
+                "user_answer": "C",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "2": {
+                "user_answer": "A",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "3": {
+                "user_answer": "B",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "4": {
+                "user_answer": "B",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "5": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "B"
+            },
+            "6": {
+                "user_answer": "B",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "7": {
+                "user_answer": "C",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "8": {
+                "user_answer": "D",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "9": {
+                "user_answer": "A",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "10": {
+                "user_answer": "B",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "11": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "B"
+            },
+            "12": {
+                "user_answer": "C",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "13": {
+                "user_answer": "A",
+                "points": 5.0,
+                "earned": 5.0,
+                "is_correct": true,
+                "type": "M"
+            },
+            "14": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "B"
+            },
+            "15": {
+                "user_answer": "D",
+                "points": 5.0,
+                "earned": 5.0,
+                "is_correct": true,
+                "type": "M"
+            }
+        }
+    },
+    {
+        "id": "4ef2dae8-938a-436a-b069-927ce125574a",
+        "test_id": "1769669012",
+        "test_name": "10-sinf Informatika 1- chorak",
+        "name": "O'ROLOV MAHMUD",
+        "class_name": "10-A",
+        "timestamp": "2026-02-02 12:00",
+        "total_score": 34.0,
+        "max_score": 39.99999999999999,
+        "details": {
+            "1": {
+                "user_answer": "C",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "2": {
+                "user_answer": "A",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "3": {
+                "user_answer": "B",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "4": {
+                "user_answer": "B",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "5": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "B"
+            },
+            "6": {
+                "user_answer": "B",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "7": {
+                "user_answer": "C",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "8": {
+                "user_answer": "D",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "9": {
+                "user_answer": "A",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "10": {
+                "user_answer": "B",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "11": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "B"
+            },
+            "12": {
+                "user_answer": "C",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "13": {
+                "user_answer": "A",
+                "points": 5.0,
+                "earned": 5.0,
+                "is_correct": true,
+                "type": "M"
+            },
+            "14": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "B"
+            },
+            "15": {
+                "user_answer": "D",
+                "points": 5.0,
+                "earned": 5.0,
+                "is_correct": true,
+                "type": "M"
+            }
+        }
+    },
+    {
+        "id": "25495c8d-c75e-4b67-b1e3-c6e7b55d6031",
+        "test_id": "1769669012",
+        "test_name": "10-sinf Informatika 1- chorak",
+        "name": "O'ROQOVA  XOSIYAT",
+        "class_name": "10-B",
+        "timestamp": "2026-02-02 13:34",
+        "total_score": 32.6,
+        "max_score": 39.99999999999999,
+        "details": {
+            "1": {
+                "user_answer": "C",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "2": {
+                "user_answer": "A",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "3": {
+                "user_answer": "B",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "4": {
+                "user_answer": "B",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "5": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "B"
+            },
+            "6": {
+                "user_answer": "B",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "7": {
+                "user_answer": "C",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "8": {
+                "user_answer": "D",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "9": {
+                "user_answer": "A",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "10": {
+                "user_answer": "C",
+                "points": 2.4,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "11": {
+                "user_answer": "D",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "B"
+            },
+            "12": {
+                "user_answer": "C",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "13": {
+                "user_answer": "A",
+                "points": 5.0,
+                "earned": 5.0,
+                "is_correct": true,
+                "type": "M"
+            },
+            "14": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "B"
+            },
+            "15": {
+                "user_answer": "C",
+                "points": 5.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "M"
+            }
+        }
+    },
+    {
+        "id": "f2bd39f9-0ecd-41d2-af82-9323b6bcfdee",
+        "test_id": "1769669012",
+        "test_name": "10-sinf Informatika 1- chorak",
+        "name": "RUZIYEV SAMARIDDIN ",
+        "class_name": "10-B",
+        "timestamp": "2026-02-02 13:36",
+        "total_score": 34.0,
+        "max_score": 39.99999999999999,
+        "details": {
+            "1": {
+                "user_answer": "C",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "2": {
+                "user_answer": "A",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "3": {
+                "user_answer": "B",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "4": {
+                "user_answer": "B",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "5": {
+                "user_answer": "D",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "B"
+            },
+            "6": {
+                "user_answer": "B",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "7": {
+                "user_answer": "C",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "8": {
+                "user_answer": "D",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "9": {
+                "user_answer": "A",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "10": {
+                "user_answer": "B",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "11": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "B"
+            },
+            "12": {
+                "user_answer": "C",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "13": {
+                "user_answer": "A",
+                "points": 5.0,
+                "earned": 5.0,
+                "is_correct": true,
+                "type": "M"
+            },
+            "14": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "B"
+            },
+            "15": {
+                "user_answer": "D",
+                "points": 5.0,
+                "earned": 5.0,
+                "is_correct": true,
+                "type": "M"
+            }
+        }
+    },
+    {
+        "id": "4d52325c-5976-450d-bea5-a6fe95e9258f",
+        "test_id": "1769669012",
+        "test_name": "10-sinf Informatika 1- chorak",
+        "name": "MENGLIYEV AZIZBEK",
+        "class_name": "10-B",
+        "timestamp": "2026-02-02 13:37",
+        "total_score": 34.0,
+        "max_score": 39.99999999999999,
+        "details": {
+            "1": {
+                "user_answer": "C",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "2": {
+                "user_answer": "A",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "3": {
+                "user_answer": "B",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "4": {
+                "user_answer": "B",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "5": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "B"
+            },
+            "6": {
+                "user_answer": "B",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "7": {
+                "user_answer": "C",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "8": {
+                "user_answer": "D",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "9": {
+                "user_answer": "A",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "10": {
+                "user_answer": "B",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "11": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "B"
+            },
+            "12": {
+                "user_answer": "C",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "13": {
+                "user_answer": "A",
+                "points": 5.0,
+                "earned": 5.0,
+                "is_correct": true,
+                "type": "M"
+            },
+            "14": {
+                "user_answer": "D",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "B"
+            },
+            "15": {
+                "user_answer": "D",
+                "points": 5.0,
+                "earned": 5.0,
+                "is_correct": true,
+                "type": "M"
+            }
+        }
+    },
+    {
+        "id": "acfabed3-cb99-46a0-a318-54143ef45011",
+        "test_id": "1769669012",
+        "test_name": "10-sinf Informatika 1- chorak",
+        "name": "TOG'AYMUROTOV SHAHRIYOR",
+        "class_name": "10-B",
+        "timestamp": "2026-02-02 13:37",
+        "total_score": 35.2,
+        "max_score": 39.99999999999999,
+        "details": {
+            "1": {
+                "user_answer": "B",
+                "points": 2.4,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "2": {
+                "user_answer": "B",
+                "points": 2.4,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "3": {
+                "user_answer": "B",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "4": {
+                "user_answer": "B",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "5": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "B"
+            },
+            "6": {
+                "user_answer": "B",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "7": {
+                "user_answer": "C",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "8": {
+                "user_answer": "D",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "9": {
+                "user_answer": "A",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "10": {
+                "user_answer": "B",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "11": {
+                "user_answer": "D",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "B"
+            },
+            "12": {
+                "user_answer": "C",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "13": {
+                "user_answer": "A",
+                "points": 5.0,
+                "earned": 5.0,
+                "is_correct": true,
+                "type": "M"
+            },
+            "14": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "B"
+            },
+            "15": {
+                "user_answer": "D",
+                "points": 5.0,
+                "earned": 5.0,
+                "is_correct": true,
+                "type": "M"
+            }
+        }
+    },
+    {
+        "id": "c0a3ce88-1ffd-4d49-8cce-f99d67fa99c6",
+        "test_id": "1769669012",
+        "test_name": "10-sinf Informatika 1- chorak",
+        "name": "ISHMURATOVA XADICHA",
+        "class_name": "10-B",
+        "timestamp": "2026-02-02 13:37",
+        "total_score": 36.0,
+        "max_score": 39.99999999999999,
+        "details": {
+            "1": {
+                "user_answer": "C",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "2": {
+                "user_answer": "A",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "3": {
+                "user_answer": "B",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "4": {
+                "user_answer": "B",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "5": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "B"
+            },
+            "6": {
+                "user_answer": "B",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "7": {
+                "user_answer": "C",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "8": {
+                "user_answer": "D",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "9": {
+                "user_answer": "A",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "10": {
+                "user_answer": "B",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "11": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "B"
+            },
+            "12": {
+                "user_answer": "C",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "13": {
+                "user_answer": "A",
+                "points": 5.0,
+                "earned": 5.0,
+                "is_correct": true,
+                "type": "M"
+            },
+            "14": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "B"
+            },
+            "15": {
+                "user_answer": "D",
+                "points": 5.0,
+                "earned": 5.0,
+                "is_correct": true,
+                "type": "M"
+            }
+        }
+    },
+    {
+        "id": "227d25d7-6d7d-4667-a7d1-77fa256785df",
+        "test_id": "1769669012",
+        "test_name": "10-sinf Informatika 1- chorak",
+        "name": "TOSHBOYEV SHOHJAHON",
+        "class_name": "10-B",
+        "timestamp": "2026-02-02 13:38",
+        "total_score": 34.0,
+        "max_score": 39.99999999999999,
+        "details": {
+            "1": {
+                "user_answer": "C",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "2": {
+                "user_answer": "A",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "3": {
+                "user_answer": "B",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "4": {
+                "user_answer": "B",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "5": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "B"
+            },
+            "6": {
+                "user_answer": "B",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "7": {
+                "user_answer": "C",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "8": {
+                "user_answer": "D",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "9": {
+                "user_answer": "A",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "10": {
+                "user_answer": "B",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "11": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "B"
+            },
+            "12": {
+                "user_answer": "C",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "13": {
+                "user_answer": "A",
+                "points": 5.0,
+                "earned": 5.0,
+                "is_correct": true,
+                "type": "M"
+            },
+            "14": {
+                "user_answer": "D",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "B"
+            },
+            "15": {
+                "user_answer": "D",
+                "points": 5.0,
+                "earned": 5.0,
+                "is_correct": true,
+                "type": "M"
+            }
+        }
+    },
+    {
+        "id": "99de0009-9c0c-4c19-8946-ac2d419ee97f",
+        "test_id": "1769669012",
+        "test_name": "10-sinf Informatika 1- chorak",
+        "name": "MAMADAMINOV BUNYOD",
+        "class_name": "10-B",
+        "timestamp": "2026-02-02 13:39",
+        "total_score": 35.0,
+        "max_score": 39.99999999999999,
+        "details": {
+            "1": {
+                "user_answer": "C",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "2": {
+                "user_answer": "A",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "3": {
+                "user_answer": "B",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "4": {
+                "user_answer": "B",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "5": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "B"
+            },
+            "6": {
+                "user_answer": "B",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "7": {
+                "user_answer": "C",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "8": {
+                "user_answer": "D",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "9": {
+                "user_answer": "A",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "10": {
+                "user_answer": "B",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "11": {
+                "user_answer": "D",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "B"
+            },
+            "12": {
+                "user_answer": "C",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "13": {
+                "user_answer": "A",
+                "points": 5.0,
+                "earned": 5.0,
+                "is_correct": true,
+                "type": "M"
+            },
+            "14": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "B"
+            },
+            "15": {
+                "user_answer": "A",
+                "points": 5.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "M"
+            }
+        }
+    },
+    {
+        "id": "3124734d-3b4d-4a52-8073-41c10db530fd",
+        "test_id": "1769669012",
+        "test_name": "10-sinf Informatika 1- chorak",
+        "name": "MUHIDDINOV JAVOHIR",
+        "class_name": "10-B",
+        "timestamp": "2026-02-02 13:43",
+        "total_score": 33.2,
+        "max_score": 39.99999999999999,
+        "details": {
+            "1": {
+                "user_answer": "C",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "2": {
+                "user_answer": "A",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "3": {
+                "user_answer": "B",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "4": {
+                "user_answer": "B",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "5": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "B"
+            },
+            "6": {
+                "user_answer": "B",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "7": {
+                "user_answer": "C",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "8": {
+                "user_answer": "D",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "9": {
+                "user_answer": "B",
+                "points": 2.4,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "10": {
+                "user_answer": "A",
+                "points": 2.4,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "11": {
+                "user_answer": "D",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "B"
+            },
+            "12": {
+                "user_answer": "C",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "13": {
+                "user_answer": "A",
+                "points": 5.0,
+                "earned": 5.0,
+                "is_correct": true,
+                "type": "M"
+            },
+            "14": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "B"
+            },
+            "15": {
+                "user_answer": "D",
+                "points": 5.0,
+                "earned": 5.0,
+                "is_correct": true,
+                "type": "M"
+            }
+        }
+    },
+    {
+        "id": "c4f166e7-750c-4928-a3f7-78932545aff6",
+        "test_id": "1769669012",
+        "test_name": "10-sinf Informatika 1- chorak",
+        "name": "SAPAROV BEHRUZ",
+        "class_name": "10-B",
+        "timestamp": "2026-02-02 13:47",
+        "total_score": 34.0,
+        "max_score": 39.99999999999999,
+        "details": {
+            "1": {
+                "user_answer": "C",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "2": {
+                "user_answer": "A",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "3": {
+                "user_answer": "B",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "4": {
+                "user_answer": "B",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "5": {
+                "user_answer": "D",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "B"
+            },
+            "6": {
+                "user_answer": "B",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "7": {
+                "user_answer": "C",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "8": {
+                "user_answer": "D",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "9": {
+                "user_answer": "A",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "10": {
+                "user_answer": "B",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "11": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "B"
+            },
+            "12": {
+                "user_answer": "C",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "13": {
+                "user_answer": "A",
+                "points": 5.0,
+                "earned": 5.0,
+                "is_correct": true,
+                "type": "M"
+            },
+            "14": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "B"
+            },
+            "15": {
+                "user_answer": "D",
+                "points": 5.0,
+                "earned": 5.0,
+                "is_correct": true,
+                "type": "M"
+            }
+        }
+    },
+    {
+        "id": "a8dfb0ed-ce46-48c7-ab03-782a5285dfa0",
+        "test_id": "1769669012",
+        "test_name": "10-sinf Informatika 1- chorak",
+        "name": "ISMOILOV DONIYOR",
+        "class_name": "10-B",
+        "timestamp": "2026-02-02 13:48",
+        "total_score": 34.0,
+        "max_score": 39.99999999999999,
+        "details": {
+            "1": {
+                "user_answer": "C",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "2": {
+                "user_answer": "A",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "3": {
+                "user_answer": "B",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "4": {
+                "user_answer": "B",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "5": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "B"
+            },
+            "6": {
+                "user_answer": "B",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "7": {
+                "user_answer": "C",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "8": {
+                "user_answer": "D",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "9": {
+                "user_answer": "A",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "10": {
+                "user_answer": "B",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "11": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "B"
+            },
+            "12": {
+                "user_answer": "C",
+                "points": 2.4,
+                "earned": 2.4,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "13": {
+                "user_answer": "A",
+                "points": 5.0,
+                "earned": 5.0,
+                "is_correct": true,
+                "type": "M"
+            },
+            "14": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "B"
+            },
+            "15": {
+                "user_answer": "D",
+                "points": 5.0,
+                "earned": 5.0,
+                "is_correct": true,
+                "type": "M"
+            }
+        }
+    }
+]

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Testni Tanlash</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <style>
+        .test-card {
+            background: white;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 15px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: transform 0.2s;
+            border-left: 5px solid #3498db;
+        }
+
+        .test-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .test-title {
+            font-size: 20px;
+            font-weight: bold;
+            color: #2c3e50;
+        }
+    </style>
+</head>
+
+<body style="display: block; height: auto;">
+    <div class="container" style="max-width: 800px; margin-top: 50px;">
+        <h1 style="text-align: center;">📚 Mavjud Testlar</h1>
+        <p style="text-align: center; color: #666; margin-bottom: 30px;">Iltimos, o'qituvchi aytgan sinf yoki testni
+            tanlang:</p>
+
+        {% for test in tests %}
+        <div class="test-card">
+            <div class="test-title">{{ test.name }}</div>
+            <a href="/test/{{ test.id }}" class="btn btn-primary">Boshlash 👉</a>
+        </div>
+        {% else %}
+        <div style="text-align: center; padding: 40px; background: white; border-radius: 8px;">
+            <h3>Hozircha testlar yo'q 📭</h3>
+            <p>O'qituvchi hali test qo'shmagan.</p>
+        </div>
+        {% endfor %}
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,80 @@
+{
+    "test_file": "static/uploads/9-sinf_Informatika_CHSB-2.pdf",
+    "questions": [
+        {
+            "id": 1,
+            "correct": "A",
+            "points": 5
+        },
+        {
+            "id": 2,
+            "correct": "A",
+            "points": 5
+        },
+        {
+            "id": 3,
+            "correct": "A",
+            "points": 5
+        },
+        {
+            "id": 4,
+            "correct": "A",
+            "points": 5
+        },
+        {
+            "id": 5,
+            "correct": "A",
+            "points": 5
+        },
+        {
+            "id": 6,
+            "correct": "A",
+            "points": 5
+        },
+        {
+            "id": 7,
+            "correct": "A",
+            "points": 5
+        },
+        {
+            "id": 8,
+            "correct": "A",
+            "points": 5
+        },
+        {
+            "id": 9,
+            "correct": "A",
+            "points": 5
+        },
+        {
+            "id": 10,
+            "correct": "A",
+            "points": 5
+        },
+        {
+            "id": 11,
+            "correct": "A",
+            "points": 5
+        },
+        {
+            "id": 12,
+            "correct": "A",
+            "points": 5
+        },
+        {
+            "id": 13,
+            "correct": "A",
+            "points": 5
+        },
+        {
+            "id": 14,
+            "correct": "A",
+            "points": 5
+        },
+        {
+            "id": 15,
+            "correct": "A",
+            "points": 5
+        }
+    ]
+}

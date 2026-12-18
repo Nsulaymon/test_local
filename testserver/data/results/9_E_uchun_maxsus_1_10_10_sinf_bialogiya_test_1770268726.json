@@ -1,0 +1,3622 @@
+[
+    {
+        "id": "dc2089c5-cf0c-47ba-8c3e-ea03840b8a6d",
+        "test_id": "1770268726",
+        "test_name": "9-E uchun maxsus 1_10 10 -sinf bialogiya test ",
+        "name": "MAMARADJABOVA CHAROS",
+        "class_name": "9-E",
+        "timestamp": "2026-02-05 11:31",
+        "total_score": 78.0,
+        "max_score": 100.0,
+        "details": {
+            "1": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "2": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "3": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "4": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "5": {
+                "user_answer": "D",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "6": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "7": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "8": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "9": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "10": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "11": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "12": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "13": {
+                "user_answer": "D",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "14": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "15": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "16": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "17": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "18": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "19": {
+                "user_answer": "D",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "20": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "21": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "22": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "23": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "24": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "25": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "26": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "27": {
+                "user_answer": "D",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "28": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "29": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "30": {
+                "user_answer": "D",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "31": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "32": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "33": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "34": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "35": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "36": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "37": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "38": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "39": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "40": {
+                "user_answer": "D",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "41": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "42": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "43": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "44": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "45": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "46": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "47": {
+                "user_answer": "D",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "48": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "49": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "50": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            }
+        }
+    },
+    {
+        "id": "25bcb57d-3564-47e7-85ae-ca4eab21f0bd",
+        "test_id": "1770268726",
+        "test_name": "9-E uchun maxsus 1_10 10 -sinf bialogiya test ",
+        "name": "ABDUSHARIFOVA MADINA",
+        "class_name": "9-E",
+        "timestamp": "2026-02-05 11:37",
+        "total_score": 94.0,
+        "max_score": 100.0,
+        "details": {
+            "1": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "2": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "3": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "4": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "5": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "6": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "7": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "8": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "9": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "10": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "11": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "12": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "13": {
+                "user_answer": "D",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "14": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "15": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "16": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "17": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "18": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "19": {
+                "user_answer": "D",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "20": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "21": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "22": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "23": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "24": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "25": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "26": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "27": {
+                "user_answer": "D",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "28": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "29": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "30": {
+                "user_answer": "D",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "31": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "32": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "33": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "34": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "35": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "36": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "37": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "38": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "39": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "40": {
+                "user_answer": "D",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "41": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "42": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "43": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "44": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "45": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "46": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "47": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "48": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "49": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "50": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            }
+        }
+    },
+    {
+        "id": "001458ee-6075-431e-836c-404c8c6ec8a2",
+        "test_id": "1770268726",
+        "test_name": "9-E uchun maxsus 1_10 10 -sinf bialogiya test ",
+        "name": "MURODULLAYEVA MUSHTARIYBONU ",
+        "class_name": "9-E",
+        "timestamp": "2026-02-05 11:37",
+        "total_score": 60.0,
+        "max_score": 100.0,
+        "details": {
+            "1": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "2": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "3": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "4": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "5": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "6": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "7": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "8": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "9": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "10": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "11": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "12": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "13": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "14": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "15": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "16": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "17": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "18": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "19": {
+                "user_answer": "D",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "20": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "21": {
+                "user_answer": "D",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "22": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "23": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "24": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "25": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "26": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "27": {
+                "user_answer": "D",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "28": {
+                "user_answer": "D",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "29": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "30": {
+                "user_answer": "D",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "31": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "32": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "33": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "34": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "35": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "36": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "37": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "38": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "39": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "40": {
+                "user_answer": "D",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "41": {
+                "user_answer": "D",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "42": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "43": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "44": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "45": {
+                "user_answer": "D",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "46": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "47": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "48": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "49": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "50": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            }
+        }
+    },
+    {
+        "id": "48e94393-6e24-4863-b754-cb4f7e3483bd",
+        "test_id": "1770268726",
+        "test_name": "9-E uchun maxsus 1_10 10 -sinf bialogiya test ",
+        "name": "NORALIYEVA RAYHONA",
+        "class_name": "9-E",
+        "timestamp": "2026-02-05 11:38",
+        "total_score": 58.0,
+        "max_score": 100.0,
+        "details": {
+            "1": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "2": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "3": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "4": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "5": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "6": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "7": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "8": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "9": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "10": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "11": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "12": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "13": {
+                "user_answer": "D",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "14": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "15": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "16": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "17": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "18": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "19": {
+                "user_answer": "D",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "20": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "21": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "22": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "23": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "24": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "25": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "26": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "27": {
+                "user_answer": "D",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "28": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "29": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "30": {
+                "user_answer": "D",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "31": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "32": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "33": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "34": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "35": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "36": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "37": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "38": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "39": {
+                "user_answer": "D",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "40": {
+                "user_answer": "D",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "41": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "42": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "43": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "44": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "45": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "46": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "47": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "48": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "49": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "50": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            }
+        }
+    },
+    {
+        "id": "eb8529c2-2f37-45dc-b1b5-a1a57613c522",
+        "test_id": "1770268726",
+        "test_name": "9-E uchun maxsus 1_10 10 -sinf bialogiya test ",
+        "name": "HAYDAROVA FARANGIZ",
+        "class_name": "9-E",
+        "timestamp": "2026-02-05 11:40",
+        "total_score": 76.0,
+        "max_score": 100.0,
+        "details": {
+            "1": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "2": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "3": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "4": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "5": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "6": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "7": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "8": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "9": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "10": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "11": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "12": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "13": {
+                "user_answer": "D",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "14": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "15": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "16": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "17": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "18": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "19": {
+                "user_answer": "D",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "20": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "21": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "22": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "23": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "24": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "25": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "26": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "27": {
+                "user_answer": "D",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "28": {
+                "user_answer": "D",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "29": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "30": {
+                "user_answer": "D",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "31": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "32": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "33": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "34": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "35": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "36": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "37": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "38": {
+                "user_answer": "D",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "39": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "40": {
+                "user_answer": "D",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "41": {
+                "user_answer": "D",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "42": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "43": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "44": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "45": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "46": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "47": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "48": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "49": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "50": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            }
+        }
+    },
+    {
+        "id": "61ad0ef8-5785-4476-8a5f-96a8540374d7",
+        "test_id": "1770268726",
+        "test_name": "9-E uchun maxsus 1_10 10 -sinf bialogiya test ",
+        "name": "YO`LDOSHEV DIYORBEK",
+        "class_name": "9-E",
+        "timestamp": "2026-02-05 11:50",
+        "total_score": 70.0,
+        "max_score": 100.0,
+        "details": {
+            "1": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "2": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "3": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "4": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "5": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "6": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "7": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "8": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "9": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "10": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "11": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "12": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "13": {
+                "user_answer": "D",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "14": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "15": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "16": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "17": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "18": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "19": {
+                "user_answer": "D",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "20": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "21": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "22": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "23": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "24": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "25": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "26": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "27": {
+                "user_answer": "D",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "28": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "29": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "30": {
+                "user_answer": "D",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "31": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "32": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "33": {
+                "user_answer": "D",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "34": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "35": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "36": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "37": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "38": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "39": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "40": {
+                "user_answer": "D",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "41": {
+                "user_answer": "D",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "42": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "43": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "44": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "45": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "46": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "47": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "48": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "49": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "50": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            }
+        }
+    },
+    {
+        "id": "0c52a419-b1ed-4a89-85d2-f15528245b37",
+        "test_id": "1770268726",
+        "test_name": "9-E uchun maxsus 1_10 10 -sinf bialogiya test ",
+        "name": "NORMO'MINOVA AEVINCH",
+        "class_name": "9-E",
+        "timestamp": "2026-02-05 12:19",
+        "total_score": 96.0,
+        "max_score": 100.0,
+        "details": {
+            "1": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "2": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "3": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "4": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "5": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "6": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "7": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "8": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "9": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "10": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "11": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "12": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "13": {
+                "user_answer": "D",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "14": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "15": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "16": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "17": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "18": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "19": {
+                "user_answer": "D",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "20": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "21": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "22": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "23": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "24": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "25": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "26": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "27": {
+                "user_answer": "D",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "28": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "29": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "30": {
+                "user_answer": "D",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "31": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "32": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "33": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "34": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "35": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "36": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "37": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "38": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "39": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "40": {
+                "user_answer": "D",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "41": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "42": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "43": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "44": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "45": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "46": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "47": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "48": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "49": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "50": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            }
+        }
+    },
+    {
+        "id": "4df883e3-dd75-4e74-a5c8-fe2a8a706b50",
+        "test_id": "1770268726",
+        "test_name": "9-E uchun maxsus 1_10 10 -sinf bialogiya test ",
+        "name": "TURSUNQULOVA MAHBUBA",
+        "class_name": "9-E",
+        "timestamp": "2026-02-05 12:28",
+        "total_score": 64.0,
+        "max_score": 100.0,
+        "details": {
+            "1": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "2": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "3": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "4": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "5": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "6": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "7": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "8": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "9": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "10": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "11": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "12": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "13": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "14": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "15": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "16": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "17": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "18": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "19": {
+                "user_answer": "D",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "20": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "21": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "22": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "23": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "24": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "25": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "26": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "27": {
+                "user_answer": "D",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "28": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "29": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "30": {
+                "user_answer": "D",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "31": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "32": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "33": {
+                "user_answer": "D",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "34": {
+                "user_answer": "D",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "35": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "36": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "37": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "38": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "39": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "40": {
+                "user_answer": "D",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "41": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "42": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "43": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "44": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "45": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "46": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "47": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "48": {
+                "user_answer": "D",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "49": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "50": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            }
+        }
+    },
+    {
+        "id": "cfaf1255-2f21-4f85-ace9-3ac76bbaf922",
+        "test_id": "1770268726",
+        "test_name": "9-E uchun maxsus 1_10 10 -sinf bialogiya test ",
+        "name": "NORTOJIYEVA XOLIDA",
+        "class_name": "9-E",
+        "timestamp": "2026-02-05 12:29",
+        "total_score": 60.0,
+        "max_score": 100.0,
+        "details": {
+            "1": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "2": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "3": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "4": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "5": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "6": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "7": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "8": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "9": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "10": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "11": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "12": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "13": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "14": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "15": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "16": {
+                "user_answer": "D",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "17": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "18": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "19": {
+                "user_answer": "D",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "20": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "21": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "22": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "23": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "24": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "25": {
+                "user_answer": "D",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "26": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "27": {
+                "user_answer": "D",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "28": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "29": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "30": {
+                "user_answer": "D",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "31": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "32": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "33": {
+                "user_answer": "D",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "34": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "35": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "36": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "37": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "38": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "39": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "40": {
+                "user_answer": "D",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "41": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "42": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "43": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "44": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "45": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "46": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "47": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "48": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "49": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "50": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            }
+        }
+    },
+    {
+        "id": "19ca56bd-af97-466c-b6b8-7b0393267e1a",
+        "test_id": "1770268726",
+        "test_name": "9-E uchun maxsus 1_10 10 -sinf bialogiya test ",
+        "name": "TESHABOYEVA NAFOSAT",
+        "class_name": "9-E",
+        "timestamp": "2026-02-05 12:31",
+        "total_score": 48.0,
+        "max_score": 100.0,
+        "details": {
+            "1": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "2": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "3": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "4": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "5": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "6": {
+                "user_answer": "D",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "7": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "8": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "9": {
+                "user_answer": "D",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "10": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "11": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "12": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "13": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "14": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "15": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "16": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "17": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "18": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "19": {
+                "user_answer": "D",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "20": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "21": {
+                "user_answer": "D",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "22": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "23": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "24": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "25": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "26": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "27": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "28": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "29": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "30": {
+                "user_answer": "D",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "31": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "32": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "33": {
+                "user_answer": "D",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "34": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "35": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "36": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "37": {
+                "user_answer": "D",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "38": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "39": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "40": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "41": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "42": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "43": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 2.0,
+                "is_correct": true,
+                "type": "Q"
+            },
+            "44": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "45": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "46": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "47": {
+                "user_answer": "A",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "48": {
+                "user_answer": "D",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "49": {
+                "user_answer": "C",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            },
+            "50": {
+                "user_answer": "B",
+                "points": 2.0,
+                "earned": 0,
+                "is_correct": false,
+                "type": "Q"
+            }
+        }
+    }
+]

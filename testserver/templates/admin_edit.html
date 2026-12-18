@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tahrirlash: {{ test.name }}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <style>
+        .admin-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .tab-btn {
+            background: none;
+            border: none;
+            font-size: 18px;
+            padding: 10px;
+            cursor: pointer;
+            border-bottom: 3px solid transparent;
+        }
+
+        .tab-btn.active {
+            border-bottom-color: #3498db;
+            color: #3498db;
+            font-weight: bold;
+        }
+
+        .tab-content {
+            display: none;
+        }
+
+        .tab-content.active {
+            display: block;
+        }
+
+        .btn-delete {
+            background-color: #e74c3c;
+            color: white;
+            border: none;
+            padding: 5px 10px;
+            font-size: 12px;
+            cursor: pointer;
+            border-radius: 4px;
+        }
+
+        .bqm-inputs {
+            display: flex;
+            gap: 20px;
+            background: #eef7ff;
+            padding: 15px;
+            border-radius: 6px;
+            border: 1px solid #cce5ff;
+            margin-bottom: 20px;
+        }
+
+        .bqm-group {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .bqm-group label {
+            font-weight: bold;
+        }
+
+        .bqm-group input {
+            width: 60px;
+            text-align: center;
+            font-weight: bold;
+            color: #2980b9;
+        }
+
+        .type-indicator-B {
+            background-color: #e3f2fd;
+            color: #0d47a1;
+        }
+
+        .type-indicator-Q {
+            background-color: #fff3e0;
+            color: #e65100;
+        }
+
+        .type-indicator-M {
+            background-color: #fbe9e7;
+            color: #bf360c;
+        }
+
+        @media print {
+            @page {
+                margin: 0;
+            }
+
+            .no-print {
+                display: none !important;
+            }
+
+            .container {
+                width: 100%;
+                max-width: none;
+                box-shadow: none;
+                padding: 0;
+                margin: 0;
+            }
+
+            body {
+                background-color: white;
+                padding: 10px;
+            }
+
+            /* 20px dan 10px ga kamaytirdim */
+
+            table {
+                font-size: 10px;
+                width: 100%;
+                table-layout: fixed;
+            }
+
+            /* 11px dan 10px ga */
+            th,
+            td {
+                padding: 2px !important;
+                border: 1px solid #000;
+                word-wrap: break-word;
+            }
+
+            /* Padding kamaytirildi */
+            th {
+                background-color: #ddd !important;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+
+            /* Batafsil (katakchalar) ustunini printda kichraytirish yoki yashirish mumkin, lekin hozircha qoldiramiz */
+            .result-grid {
+                gap: 1px;
+                display: flex;
+                flex-wrap: wrap;
+            }
+
+            .res-item {
+                width: 10px;
+                height: 10px;
+                font-size: 7px;
+                border-radius: 1px;
+                /* Kichraytirildi */
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+                border: 1px solid #999;
+                color: black;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+            }
+
+            .res-correct {
+                background-color: #eee;
+                font-weight: bold;
+            }
+
+            .res-wrong {
+                background-color: #fff;
+                color: #000;
+            }
+
+            .date-display {
+                display: block;
+            }
+
+            .date-original {
+                display: none;
+            }
+
+            .print-only-title {
+                display: block !important;
+                text-align: center;
+                margin-bottom: 10px;
+                font-size: 16pt;
+                font-weight: bold;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container" style="max-width: 1200px;"> <!-- Kenygaytirildi -->
+        <h1 class="print-only-title" style="display:none;">{{ test.name }}</h1>
+
+        <div class="admin-header no-print">
+            <div>
+                <a href="/admin" style="text-decoration: none; font-size: 20px; margin-right: 10px;">⬅️</a>
+                <h1 style="display:inline;">{{ test.name }}</h1>
+            </div>
+            <div>
+                <a href="/test/{{ test.id }}" target="_blank" class="btn btn-primary">Testni Ko'rish (Student)</a>
+
+                <form action="/admin/delete_test/{{ test.id }}" method="POST"
+                    style="display: inline; margin-left: 10px;"
+                    onsubmit="return confirm('Test butunlay o\'chirib yuboriladi! Tasdiqlaysizmi?')">
+                    <button class="btn btn-danger">🗑️ Testni O'chirish</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="no-print">
+            <button class="tab-btn active" onclick="openTab('settings')">Sozlamalar</button>
+            <button class="tab-btn" onclick="openTab('results')">Natijalar</button>
+        </div>
+        <hr class="no-print">
+
+        <!-- SOZLAMALAR -->
+        <div id="settings" class="tab-content active no-print">
+            <div class="config-section">
+                <form action="/admin/save_test_config/{{ test.id }}" method="POST" enctype="multipart/form-data"
+                    id="configForm">
+
+                    <h3>1. Ballar Qiymati (BQM) va Parol</h3>
+                    <div class="bqm-inputs">
+                        <div class="bqm-group">
+                            <label>B (Bilish):</label>
+                            <input type="number" name="score_b" value="{{ test.score_values.B }}" step="0.5" required>
+                            ball
+                        </div>
+                        <div class="bqm-group">
+                            <label>Q (Qo'llash):</label>
+                            <input type="number" name="score_q" value="{{ test.score_values.Q }}" step="0.5" required>
+                            ball
+                        </div>
+                        <div class="bqm-group">
+                            <label>M (Mulohaza):</label>
+                            <input type="number" name="score_m" value="{{ test.score_values.M }}" step="0.5" required>
+                            ball
+                        </div>
+                    </div>
+
+                    <div
+                        style="background: #fff3cd; padding: 15px; border-radius: 6px; border: 1px solid #ffeeba; margin-bottom: 20px; display: flex; align-items: center; gap: 10px;">
+                        <label style="font-weight: bold;">🔒 Test Paroli (ixtiyoriy):</label>
+                        <input type="text" name="password" value="{{ test.password if test.password else '' }}"
+                            placeholder="xxxx" maxlength="4"
+                            style="width: 80px; text-align: center; padding: 5px; font-weight: bold;">
+                        <small style="color: #856404;">Agar bo'sh bo'lsa, parol so'ralmaydi.</small>
+                    </div>
+
+                    <h3>2. PDF Fayl</h3>
+                    <div style="margin-bottom: 20px;">
+                        <input type="file" name="pdf_file" accept=".pdf">
+                        {% if test.test_file %}
+                        <span style="color: green; margin-left: 10px;">✅ Fayl yuklangan: <a href="/{{ test.test_file }}"
+                                target="_blank">Ko'rish</a></span>
+                        {% else %}
+                        <span style="color: red;">❌ Fayl yo'q</span>
+                        {% endif %}
+                    </div>
+
+                    <h3>3. Kalitlar va Turlar</h3>
+                    <div style="margin-bottom: 10px;">
+                        <label>Savollar soni:</label>
+                        <input type="number" id="qCount" value="{{ test.questions|length if test.questions else 15 }}"
+                            min="1" max="100" style="width: 60px;">
+                        <button type="button" class="btn btn-primary" onclick="generateMatrix()">Matritsani
+                            Yangilash</button>
+                    </div>
+
+                    <div id="matrixContainer" class="matrix-editor"></div>
+                    <input type="hidden" name="questions_json" id="questionsJson">
+
+                    <div style="margin-top: 20px;">
+                        <button type="button" onclick="saveForm()" class="btn btn-success"
+                            style="width: 100%; padding: 15px;">💾 Barcha Sozlamalarni Saqlash</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <!-- NATIJALAR -->
+        <div id="results" class="tab-content">
+            <div style="display: flex; justify-content: space-between; margin-bottom: 15px;" class="no-print">
+                <h3>📊 Natijalar ({{ results|length }} ta)</h3>
+                <div style="display: flex; gap: 10px; align-items: center;">
+                    <a href="/admin/export/{{ test.id }}" class="btn btn-success" style="text-decoration: none;">📥
+                        Excelga (.csv)</a>
+                    <input type="text" id="printDateInput" placeholder="Sana (masalan: 29.01.2025)"
+                        style="padding: 8px; border: 1px solid #ddd; border-radius: 4px;">
+                    <button class="btn btn-primary" onclick="printWithDate()">🖨️ Chop etish</button>
+                </div>
+            </div>
+
+            <table style="width: 100%; border-collapse: collapse;" id="resultsTable">
+                <thead>
+                    <tr style="background: #2c3e50; color: white; cursor: pointer;">
+                        <th style="padding: 5px; width: 30px;" onclick="sortTable(0)">№</th>
+                        <th style="padding: 5px; width: 70px;" onclick="sortTable(1)">Sana</th>
+                        <th style="padding: 5px; width: 50px;" onclick="sortTable(2)">Sinf</th>
+                        <th style="padding: 5px;" onclick="sortTable(3)">Ism</th>
+                        <th style="padding: 5px; width: 40px;" title="Bilish">B</th>
+                        <th style="padding: 5px; width: 40px;" title="Qo'llash">Q</th>
+                        <th style="padding: 5px; width: 40px;" title="Mulohaza">M</th>
+                        <th style="padding: 5px; width: 50px;" onclick="sortTable(7)">Jami</th>
+                        <th style="padding: 5px;">Batafsil</th>
+                        <th style="padding: 5px; width: 30px;" class="no-print">X</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for res in results %}
+                    <tr style="border-bottom: 1px solid #ddd;">
+                        <td style="text-align: center;">{{ loop.index }}</td>
+                        <td style="font-size: 12px; text-align: center;" class="date-cell">
+                            <span class="date-content">{{ res.timestamp.split(' ')[0] }}</span>
+                            <br>
+                            <small class="no-print" style="color: #888;">{{ res.timestamp.split(' ')[1] }}</small>
+                            <!-- Hidden date for sorting -->
+                            <span style="display:none;">{{ res.timestamp }}</span>
+                        </td>
+                        <td style="text-align: center; font-weight: bold; color: #555; font-size: 12px;">{{
+                            res.class_name if res.class_name else '-' }}</td>
+                        <td style="font-weight: bold; font-size: 13px;">{{ res.name }}</td>
+
+                        <!-- Breakdown (BQM) -->
+                        <td style="text-align: center; background: #e3f2fd; font-size: 12px;">{{ res.breakdown.B }}</td>
+                        <td style="text-align: center; background: #fff3e0; font-size: 12px;">{{ res.breakdown.Q }}</td>
+                        <td style="text-align: center; background: #fbe9e7; font-size: 12px;">{{ res.breakdown.M }}</td>
+
+                        <td style="text-align: center; font-weight: bold; font-size: 14px;">{{ res.total_score }}</td>
+
+                        <td>
+                            <div class="result-grid">
+                                {% for qid, detail in res.details.items() %}
+                                <div class="res-item {{ 'res-correct' if detail.is_correct else 'res-wrong' }}"
+                                    style="{{ 'border: 1px solid #000;' if detail.type == 'M' else '' }}">
+                                    {{ qid }}
+                                </div>
+                                {% endfor %}
+                            </div>
+                        </td>
+                        <td class="no-print" style="text-align: center;">
+                            <form action="/admin/delete_result/{{ test.id }}/{{ res.id if res.id else 'LEGACY' }}"
+                                method="POST" onsubmit="return confirm('O\'chirilsinmi?')">
+                                <button class="btn-delete">X</button>
+                            </form>
+                        </td>
+                    </tr>
+                    {% else %}
+                    <tr>
+                        <td colspan="10" style="text-align: center; padding: 20px;">Natijalar yo'q</td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <script>
+        function openTab(tabName) {
+            document.querySelectorAll('.tab-content').forEach(el => (!el.classList.contains('no-print')) && el.classList.remove('active'));
+            document.getElementById(tabName).classList.add('active');
+            document.querySelectorAll('.tab-btn').forEach(el => el.classList.remove('active'));
+            if (event) event.target.classList.add('active');
+        }
+
+        function sortTable(n) {
+            var table, rows, switching, i, x, y, shouldSwitch, dir, switchcount = 0;
+            table = document.getElementById("resultsTable");
+            switching = true;
+            dir = "asc";
+            while (switching) {
+                switching = false;
+                rows = table.rows;
+                for (i = 1; i < (rows.length - 1); i++) {
+                    shouldSwitch = false;
+                    x = rows[i].getElementsByTagName("TD")[n];
+                    y = rows[i + 1].getElementsByTagName("TD")[n];
+                    let xVal = x.textContent.trim().toLowerCase();
+                    let yVal = y.textContent.trim().toLowerCase();
+
+                    // Specific logic for score or number columns
+                    if (n === 0 || n === 7) {
+                        xVal = parseFloat(xVal) || 0;
+                        yVal = parseFloat(yVal) || 0;
+                    }
+
+                    if (dir == "asc") {
+                        if (xVal > yVal) { shouldSwitch = true; break; }
+                    } else if (dir == "desc") {
+                        if (xVal < yVal) { shouldSwitch = true; break; }
+                    }
+                }
+                if (shouldSwitch) {
+                    rows[i].parentNode.insertBefore(rows[i + 1], rows[i]);
+                    switching = true;
+                    switchcount++;
+                } else {
+                    if (switchcount == 0 && dir == "asc") {
+                        dir = "desc";
+                        switching = true;
+                    }
+                }
+            }
+        }
+
+        const currentQuestions = {{ test.questions | tojson }};
+
+        function generateMatrix() {
+            const count = document.getElementById('qCount').value;
+            const container = document.getElementById('matrixContainer');
+            container.innerHTML = '';
+
+            for (let i = 1; i <= count; i++) {
+                let existing = currentQuestions.find(q => q.id == i);
+                let correct = existing ? existing.correct : 'A';
+                let type = existing ? existing.type : 'Q';
+
+                const div = document.createElement('div');
+                div.className = 'matrix-col';
+                div.classList.add('type-indicator-' + type);
+
+                div.innerHTML = `
+                    <span class="num">${i}</span>
+                    <label style="font-size: 9px;">Javob</label>
+                    <select class="q-correct">
+                        <option value="A" ${correct == 'A' ? 'selected' : ''}>A</option>
+                        <option value="B" ${correct == 'B' ? 'selected' : ''}>B</option>
+                        <option value="C" ${correct == 'C' ? 'selected' : ''}>C</option>
+                        <option value="D" ${correct == 'D' ? 'selected' : ''}>D</option>
+                    </select>
+                    
+                    <label style="font-size: 9px;">Tur</label>
+                    <select class="q-type" onchange="this.parentElement.className='matrix-col type-indicator-'+this.value">
+                        <option value="B" ${type == 'B' ? 'selected' : ''}>B</option>
+                        <option value="Q" ${type == 'Q' ? 'selected' : ''}>Q</option>
+                        <option value="M" ${type == 'M' ? 'selected' : ''}>M</option>
+                    </select>
+                `;
+                container.appendChild(div);
+            }
+        }
+
+        function saveForm() {
+            const cols = document.querySelectorAll('.matrix-col');
+            const questions = [];
+
+            cols.forEach((col, index) => {
+                questions.push({
+                    id: index + 1,
+                    correct: col.querySelector('.q-correct').value,
+                    type: col.querySelector('.q-type').value
+                });
+            });
+
+            document.getElementById('questionsJson').value = JSON.stringify(questions);
+            document.getElementById('configForm').submit();
+        }
+
+        function printWithDate() {
+            const customDate = document.getElementById('printDateInput').value;
+
+            if (customDate && customDate.trim() !== "") {
+                const dateSpans = document.querySelectorAll('.date-content');
+                dateSpans.forEach(span => {
+                    span.innerText = customDate;
+                });
+            }
+
+            setTimeout(() => {
+                window.print();
+                if (customDate) location.reload();
+            }, 100);
+        }
+
+        window.onload = function () {
+            generateMatrix();
+            openTab('settings');
+        };
+    </script>
+</body>
+
+</html>

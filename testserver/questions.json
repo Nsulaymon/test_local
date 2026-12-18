@@ -1,0 +1,20 @@
+[
+    {
+        "id": 1,
+        "question": "Python dasturlash tilida chop etish funksiyasi qaysi?",
+        "options": ["output()", "print()", "echo()", "write()"],
+        "answer": "print()"
+    },
+    {
+        "id": 2,
+        "question": "HTML kengaytmasi nima?",
+        "options": [".py", ".html", ".css", ".js"],
+        "answer": ".html"
+    },
+    {
+        "id": 3,
+        "question": "Eng katta sayyora qaysi?",
+        "options": ["Yer", "Mars", "Yupiter", "Saturn"],
+        "answer": "Yupiter"
+    }
+]

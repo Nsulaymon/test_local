@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ test_name }}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body style="overflow: hidden;">
+
+    <!-- HEADER -->
+    <div
+        style="background: #2c3e50; color: white; padding: 10px 20px; display: flex; justify-content: space-between; align-items: center; height: 50px;">
+        <h2 style="margin: 0; font-size: 18px;">📝 {{ test_name }}</h2>
+        <div>
+            <a href="/" style="color: #ddd; text-decoration: none; font-size: 14px;">Chiqish</a>
+        </div>
+    </div>
+
+    <div class="full-screen">
+        <!-- CHAP: PDF Viewer -->
+        <div class="left-panel">
+            {% if test_file %}
+            <iframe src="/{{ test_file }}">
+                Brauzeringiz PDF ni ocholmaydi. <a href="/{{ test_file }}">Yuklab olish</a>
+            </iframe>
+            {% else %}
+            <div style="color: white; text-align: center;">
+                <h3>⚠️ PDF fayl yo'q</h3>
+            </div>
+            {% endif %}
+        </div>
+
+        <!-- O'NG: Javoblar Varaqasi -->
+        <div class="right-panel">
+            <form action="/submit/{{ test_id }}" method="POST" onsubmit="return combineClass()">
+
+                <div style="margin-bottom: 20px;">
+                    <label style="display:block; margin-bottom: 5px; font-weight: bold;">Sinfingiz:</label>
+                    <div style="display: flex; align-items: center; gap: 10px;">
+                        <input type="number" id="classNum" min="1" max="11" placeholder="10" required
+                            style="width: 60px; padding: 8px; border: 2px solid #3498db; border-radius: 4px; text-align: center; font-size: 16px;">
+                        <span style="font-weight: bold; font-size: 20px;">-</span>
+                        <input type="text" id="classLet" maxlength="1" placeholder="A" required
+                            style="width: 50px; padding: 8px; border: 2px solid #3498db; border-radius: 44px; text-align: center; font-size: 16px; text-transform: uppercase;"
+                            oninput="this.value = this.value.toUpperCase()">
+                    </div>
+                    <!-- Backendga yuboriladigan yashirin maydon -->
+                    <input type="hidden" name="class_name" id="fullClassName">
+                </div>
+
+                <div style="margin-bottom: 20px;">
+                    <label style="display:block; margin-bottom: 5px; font-weight: bold;">Familiya Ismingiz:</label>
+                    <input type="text" name="name" required placeholder="Familiya Ismingiz"
+                        style="width: 100%; padding: 10px; border: 2px solid #3498db; border-radius: 4px; font-size: 16px; text-transform: uppercase;"
+                        oninput="this.value = this.value.toUpperCase()">
+                </div>
+
+                <!-- Savollar ro'yxati -->
+                <div class="questions-list">
+                    {% for q in questions %}
+                    <div class="question-item"
+                        style="background: #f9f9f9; padding: 15px; margin-bottom: 10px; border-radius: 6px; border: 1px solid #ddd;">
+                        <span style="font-weight: bold; margin-right: 15px;">{{ loop.index }}.</span>
+
+                        <label style="margin-right: 15px; cursor: pointer;">
+                            <input type="radio" name="q_{{ q.id }}" value="A" required> A
+                        </label>
+                        <label style="margin-right: 15px; cursor: pointer;">
+                            <input type="radio" name="q_{{ q.id }}" value="B" required> B
+                        </label>
+                        <label style="margin-right: 15px; cursor: pointer;">
+                            <input type="radio" name="q_{{ q.id }}" value="C" required> C
+                        </label>
+                        <label style="margin-right: 15px; cursor: pointer;">
+                            <input type="radio" name="q_{{ q.id }}" value="D" required> D
+                        </label>
+                    </div>
+                    {% else %}
+                    <p style="text-align: center; color: #777;">Savollar yo'q.</p>
+                    {% endfor %}
+                </div>
+
+                <button type="submit" class="btn btn-primary"
+                    style="width: 100%; padding: 15px; font-size: 18px; margin-top: 20px;">Javoblarni Yuborish</button>
+            </form>
+
+            <div style="text-align: center; margin-top: 20px;">
+                <a href="/" style="color: #7f8c8d; text-decoration: none;">⬅️ Bosh Menyuga Qaytish</a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function combineClass() {
+            var num = document.getElementById('classNum').value;
+            var let = document.getElementById('classLet').value;
+            if (num && let) {
+                document.getElementById('fullClassName').value = num + "-" + let;
+                return true;
+            }
+            alert("Iltimos, sinfni to'liq kiriting!");
+            return false;
+        }
+    </script>
+
+</body>
+
+</html>

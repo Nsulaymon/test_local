@@ -1,0 +1,992 @@
+[
+    {
+        "id": "1794373310",
+        "name": "11-A sinf 1-chorak",
+        "password": "",
+        "visible": true,
+        "test_file": "static/uploads/test_1794373310_Informatika_va_AT_11-sinf_ORIGINAL_1-ChSB_uz.docx",
+        "score_values": {
+            "B": 2.0,
+            "Q": 2.4,
+            "M": 5.0
+        },
+        "questions": [
+            {
+                "id": 1,
+                "correct": "B",
+                "type": "B"
+            },
+            {
+                "id": 2,
+                "correct": "A",
+                "type": "B"
+            },
+            {
+                "id": 3,
+                "correct": "B",
+                "type": "Q"
+            },
+            {
+                "id": 4,
+                "correct": "A",
+                "type": "Q"
+            },
+            {
+                "id": 5,
+                "correct": "C",
+                "type": "Q"
+            },
+            {
+                "id": 6,
+                "correct": "B",
+                "type": "B"
+            },
+            {
+                "id": 7,
+                "correct": "A",
+                "type": "Q"
+            },
+            {
+                "id": 8,
+                "correct": "A",
+                "type": "Q"
+            },
+            {
+                "id": 9,
+                "correct": "B",
+                "type": "Q"
+            },
+            {
+                "id": 10,
+                "correct": "C",
+                "type": "Q"
+            },
+            {
+                "id": 11,
+                "correct": "A",
+                "type": "Q"
+            },
+            {
+                "id": 12,
+                "correct": "D",
+                "type": "Q"
+            },
+            {
+                "id": 13,
+                "correct": "B",
+                "type": "Q"
+            },
+            {
+                "id": 14,
+                "correct": "B",
+                "type": "M"
+            },
+            {
+                "id": 15,
+                "correct": "D",
+                "type": "M"
+            }
+        ]
+    },
+    {
+        "id": "1794374920",
+        "name": "11-B sinf 1-chorak",
+        "password": "",
+        "visible": true,
+        "test_file": "static/uploads/test_1794374920_Informatika_va_AT_11-sinf_ORIGINAL_1-ChSB_uz.pdf",
+        "score_values": {
+            "B": 2.0,
+            "Q": 2.4,
+            "M": 5.0
+        },
+        "questions": [
+            {
+                "id": 1,
+                "correct": "B",
+                "type": "B"
+            },
+            {
+                "id": 2,
+                "correct": "A",
+                "type": "B"
+            },
+            {
+                "id": 3,
+                "correct": "B",
+                "type": "Q"
+            },
+            {
+                "id": 4,
+                "correct": "A",
+                "type": "Q"
+            },
+            {
+                "id": 5,
+                "correct": "C",
+                "type": "Q"
+            },
+            {
+                "id": 6,
+                "correct": "B",
+                "type": "B"
+            },
+            {
+                "id": 7,
+                "correct": "A",
+                "type": "Q"
+            },
+            {
+                "id": 8,
+                "correct": "A",
+                "type": "Q"
+            },
+            {
+                "id": 9,
+                "correct": "B",
+                "type": "Q"
+            },
+            {
+                "id": 10,
+                "correct": "C",
+                "type": "Q"
+            },
+            {
+                "id": 11,
+                "correct": "A",
+                "type": "Q"
+            },
+            {
+                "id": 12,
+                "correct": "D",
+                "type": "Q"
+            },
+            {
+                "id": 13,
+                "correct": "B",
+                "type": "Q"
+            },
+            {
+                "id": 14,
+                "correct": "B",
+                "type": "M"
+            },
+            {
+                "id": 15,
+                "correct": "D",
+                "type": "M"
+            }
+        ]
+    },
+    {
+        "id": "1794377466",
+        "name": "11-C sinf 1-chorak",
+        "password": "",
+        "visible": true,
+        "test_file": "static/uploads/test_1794377466_Informatika_va_AT_11-sinf_ORIGINAL_1-ChSB_uz.pdf",
+        "score_values": {
+            "B": 2.0,
+            "Q": 2.4,
+            "M": 5.0
+        },
+        "questions": [
+            {
+                "id": 1,
+                "correct": "B",
+                "type": "B"
+            },
+            {
+                "id": 2,
+                "correct": "A",
+                "type": "B"
+            },
+            {
+                "id": 3,
+                "correct": "B",
+                "type": "Q"
+            },
+            {
+                "id": 4,
+                "correct": "A",
+                "type": "Q"
+            },
+            {
+                "id": 5,
+                "correct": "C",
+                "type": "Q"
+            },
+            {
+                "id": 6,
+                "correct": "B",
+                "type": "B"
+            },
+            {
+                "id": 7,
+                "correct": "A",
+                "type": "Q"
+            },
+            {
+                "id": 8,
+                "correct": "A",
+                "type": "Q"
+            },
+            {
+                "id": 9,
+                "correct": "B",
+                "type": "Q"
+            },
+            {
+                "id": 10,
+                "correct": "C",
+                "type": "Q"
+            },
+            {
+                "id": 11,
+                "correct": "A",
+                "type": "Q"
+            },
+            {
+                "id": 12,
+                "correct": "D",
+                "type": "Q"
+            },
+            {
+                "id": 13,
+                "correct": "B",
+                "type": "Q"
+            },
+            {
+                "id": 14,
+                "correct": "B",
+                "type": "M"
+            },
+            {
+                "id": 15,
+                "correct": "D",
+                "type": "M"
+            }
+        ]
+    },
+    {
+        "id": "1796359190",
+        "name": "10-A sinf 1 chorak chsb",
+        "password": "",
+        "visible": true,
+        "test_file": "static/uploads/test_1796359190_Informatika_va_AT_10-sinf_ORIGINAL_1-ChSB_uzE29C85.pdf",
+        "score_values": {
+            "B": 2.0,
+            "Q": 2.4,
+            "M": 5.0
+        },
+        "questions": [
+            {
+                "id": 1,
+                "correct": "B",
+                "type": "B"
+            },
+            {
+                "id": 2,
+                "correct": "A",
+                "type": "Q"
+            },
+            {
+                "id": 3,
+                "correct": "A",
+                "type": "Q"
+            },
+            {
+                "id": 4,
+                "correct": "C",
+                "type": "Q"
+            },
+            {
+                "id": 5,
+                "correct": "D",
+                "type": "Q"
+            },
+            {
+                "id": 6,
+                "correct": "B",
+                "type": "Q"
+            },
+            {
+                "id": 7,
+                "correct": "B",
+                "type": "B"
+            },
+            {
+                "id": 8,
+                "correct": "D",
+                "type": "Q"
+            },
+            {
+                "id": 9,
+                "correct": "C",
+                "type": "Q"
+            },
+            {
+                "id": 10,
+                "correct": "A",
+                "type": "M"
+            },
+            {
+                "id": 11,
+                "correct": "B",
+                "type": "B"
+            },
+            {
+                "id": 12,
+                "correct": "B",
+                "type": "Q"
+            },
+            {
+                "id": 13,
+                "correct": "A",
+                "type": "Q"
+            },
+            {
+                "id": 14,
+                "correct": "C",
+                "type": "Q"
+            },
+            {
+                "id": 15,
+                "correct": "B",
+                "type": "M"
+            }
+        ]
+    },
+    {
+        "id": "1796367654",
+        "name": "10-B sinf 1-chorak",
+        "password": "",
+        "visible": true,
+        "test_file": "static/uploads/test_1796367654_Informatika_va_AT_10-sinf_ORIGINAL_1-ChSB_uzE29C85.pdf",
+        "score_values": {
+            "B": 2.0,
+            "Q": 2.4,
+            "M": 5.0
+        },
+        "questions": [
+            {
+                "id": 1,
+                "correct": "B",
+                "type": "B"
+            },
+            {
+                "id": 2,
+                "correct": "A",
+                "type": "Q"
+            },
+            {
+                "id": 3,
+                "correct": "A",
+                "type": "Q"
+            },
+            {
+                "id": 4,
+                "correct": "C",
+                "type": "Q"
+            },
+            {
+                "id": 5,
+                "correct": "D",
+                "type": "Q"
+            },
+            {
+                "id": 6,
+                "correct": "B",
+                "type": "Q"
+            },
+            {
+                "id": 7,
+                "correct": "B",
+                "type": "B"
+            },
+            {
+                "id": 8,
+                "correct": "D",
+                "type": "Q"
+            },
+            {
+                "id": 9,
+                "correct": "C",
+                "type": "Q"
+            },
+            {
+                "id": 10,
+                "correct": "A",
+                "type": "M"
+            },
+            {
+                "id": 11,
+                "correct": "B",
+                "type": "B"
+            },
+            {
+                "id": 12,
+                "correct": "B",
+                "type": "Q"
+            },
+            {
+                "id": 13,
+                "correct": "A",
+                "type": "Q"
+            },
+            {
+                "id": 14,
+                "correct": "C",
+                "type": "Q"
+            },
+            {
+                "id": 15,
+                "correct": "B",
+                "type": "M"
+            }
+        ]
+    },
+    {
+        "id": "1797231309",
+        "name": "9-D sinf suniy intellekt   chsb 1",
+        "password": "",
+        "visible": true,
+        "test_file": "static/uploads/test_1797231309_9_sinf_suniy_intellekt_2_chorak_20_test.pdf",
+        "score_values": {
+            "B": 2.0,
+            "Q": 2.0,
+            "M": 5.0
+        },
+        "questions": [
+            {
+                "id": 1,
+                "correct": "B",
+                "type": "Q"
+            },
+            {
+                "id": 2,
+                "correct": "C",
+                "type": "Q"
+            },
+            {
+                "id": 3,
+                "correct": "A",
+                "type": "Q"
+            },
+            {
+                "id": 4,
+                "correct": "B",
+                "type": "Q"
+            },
+            {
+                "id": 5,
+                "correct": "A",
+                "type": "Q"
+            },
+            {
+                "id": 6,
+                "correct": "B",
+                "type": "Q"
+            },
+            {
+                "id": 7,
+                "correct": "B",
+                "type": "Q"
+            },
+            {
+                "id": 8,
+                "correct": "A",
+                "type": "Q"
+            },
+            {
+                "id": 9,
+                "correct": "C",
+                "type": "Q"
+            },
+            {
+                "id": 10,
+                "correct": "A",
+                "type": "Q"
+            },
+            {
+                "id": 11,
+                "correct": "C",
+                "type": "Q"
+            },
+            {
+                "id": 12,
+                "correct": "A",
+                "type": "Q"
+            },
+            {
+                "id": 13,
+                "correct": "B",
+                "type": "Q"
+            },
+            {
+                "id": 14,
+                "correct": "C",
+                "type": "Q"
+            },
+            {
+                "id": 15,
+                "correct": "A",
+                "type": "Q"
+            },
+            {
+                "id": 16,
+                "correct": "D",
+                "type": "Q"
+            },
+            {
+                "id": 17,
+                "correct": "A",
+                "type": "Q"
+            },
+            {
+                "id": 18,
+                "correct": "B",
+                "type": "Q"
+            },
+            {
+                "id": 19,
+                "correct": "A",
+                "type": "Q"
+            },
+            {
+                "id": 20,
+                "correct": "C",
+                "type": "Q"
+            }
+        ]
+    },
+    {
+        "id": "1797242965",
+        "name": "alxorazmiy test",
+        "password": "11",
+        "visible": true,
+        "test_file": "",
+        "score_values": {
+            "B": 0.9,
+            "Q": 1.5,
+            "M": 2.6
+        },
+        "questions": [
+            {
+                "id": 1,
+                "correct": "A",
+                "type": "B"
+            },
+            {
+                "id": 2,
+                "correct": "B",
+                "type": "B"
+            },
+            {
+                "id": 3,
+                "correct": "D",
+                "type": "B"
+            },
+            {
+                "id": 4,
+                "correct": "B",
+                "type": "B"
+            },
+            {
+                "id": 5,
+                "correct": "A",
+                "type": "B"
+            },
+            {
+                "id": 6,
+                "correct": "B",
+                "type": "B"
+            },
+            {
+                "id": 7,
+                "correct": "C",
+                "type": "B"
+            },
+            {
+                "id": 8,
+                "correct": "D",
+                "type": "B"
+            },
+            {
+                "id": 9,
+                "correct": "C",
+                "type": "B"
+            },
+            {
+                "id": 10,
+                "correct": "B",
+                "type": "B"
+            },
+            {
+                "id": 11,
+                "correct": "B",
+                "type": "Q"
+            },
+            {
+                "id": 12,
+                "correct": "D",
+                "type": "Q"
+            },
+            {
+                "id": 13,
+                "correct": "C",
+                "type": "Q"
+            },
+            {
+                "id": 14,
+                "correct": "A",
+                "type": "Q"
+            },
+            {
+                "id": 15,
+                "correct": "A",
+                "type": "Q"
+            },
+            {
+                "id": 16,
+                "correct": "D",
+                "type": "Q"
+            },
+            {
+                "id": 17,
+                "correct": "A",
+                "type": "Q"
+            },
+            {
+                "id": 18,
+                "correct": "C",
+                "type": "Q"
+            },
+            {
+                "id": 19,
+                "correct": "A",
+                "type": "Q"
+            },
+            {
+                "id": 20,
+                "correct": "B",
+                "type": "Q"
+            },
+            {
+                "id": 21,
+                "correct": "A",
+                "type": "M"
+            },
+            {
+                "id": 22,
+                "correct": "B",
+                "type": "M"
+            },
+            {
+                "id": 23,
+                "correct": "D",
+                "type": "M"
+            },
+            {
+                "id": 24,
+                "correct": "A",
+                "type": "M"
+            },
+            {
+                "id": 25,
+                "correct": "C",
+                "type": "M"
+            },
+            {
+                "id": 26,
+                "correct": "D",
+                "type": "M"
+            },
+            {
+                "id": 27,
+                "correct": "A",
+                "type": "M"
+            },
+            {
+                "id": 28,
+                "correct": "B",
+                "type": "M"
+            },
+            {
+                "id": 29,
+                "correct": "B",
+                "type": "M"
+            },
+            {
+                "id": 30,
+                "correct": "D",
+                "type": "M"
+            }
+        ]
+    },
+    {
+        "id": "1797495837",
+        "name": "10-E chsb 1 yarim yil",
+        "password": "1",
+        "visible": true,
+        "test_file": "static/uploads/test_1797495837_INF_10-sinfU_ORIGINAL_2-ChSB_uz.pdf",
+        "score_values": {
+            "B": 2.0,
+            "Q": 2.4,
+            "M": 5.0
+        },
+        "questions": [
+            {
+                "id": 1,
+                "correct": "B",
+                "type": "B"
+            },
+            {
+                "id": 2,
+                "correct": "A",
+                "type": "Q"
+            },
+            {
+                "id": 3,
+                "correct": "C",
+                "type": "Q"
+            },
+            {
+                "id": 4,
+                "correct": "A",
+                "type": "Q"
+            },
+            {
+                "id": 5,
+                "correct": "B",
+                "type": "Q"
+            },
+            {
+                "id": 6,
+                "correct": "B",
+                "type": "Q"
+            },
+            {
+                "id": 7,
+                "correct": "D",
+                "type": "B"
+            },
+            {
+                "id": 8,
+                "correct": "A",
+                "type": "B"
+            },
+            {
+                "id": 9,
+                "correct": "B",
+                "type": "Q"
+            },
+            {
+                "id": 10,
+                "correct": "C",
+                "type": "M"
+            },
+            {
+                "id": 11,
+                "correct": "A",
+                "type": "Q"
+            },
+            {
+                "id": 12,
+                "correct": "C",
+                "type": "Q"
+            },
+            {
+                "id": 13,
+                "correct": "B",
+                "type": "Q"
+            },
+            {
+                "id": 14,
+                "correct": "C",
+                "type": "Q"
+            },
+            {
+                "id": 15,
+                "correct": "D",
+                "type": "M"
+            }
+        ]
+    },
+    {
+        "id": "1797498673",
+        "name": "7-A sinf 1 chsb yarim yillik",
+        "password": "1",
+        "visible": true,
+        "test_file": "static/uploads/test_1797498673_INF_7-sinfU_ORIGINAL_1-ChSB_uz.pdf",
+        "score_values": {
+            "B": 2.0,
+            "Q": 2.4,
+            "M": 5.0
+        },
+        "questions": [
+            {
+                "id": 1,
+                "correct": "B",
+                "type": "Q"
+            },
+            {
+                "id": 2,
+                "correct": "D",
+                "type": "Q"
+            },
+            {
+                "id": 3,
+                "correct": "A",
+                "type": "Q"
+            },
+            {
+                "id": 4,
+                "correct": "A",
+                "type": "B"
+            },
+            {
+                "id": 5,
+                "correct": "B",
+                "type": "Q"
+            },
+            {
+                "id": 6,
+                "correct": "D",
+                "type": "Q"
+            },
+            {
+                "id": 7,
+                "correct": "C",
+                "type": "B"
+            },
+            {
+                "id": 8,
+                "correct": "D",
+                "type": "Q"
+            },
+            {
+                "id": 9,
+                "correct": "C",
+                "type": "Q"
+            },
+            {
+                "id": 10,
+                "correct": "B",
+                "type": "B"
+            },
+            {
+                "id": 11,
+                "correct": "B",
+                "type": "Q"
+            },
+            {
+                "id": 12,
+                "correct": "B",
+                "type": "Q"
+            },
+            {
+                "id": 13,
+                "correct": "C",
+                "type": "M"
+            },
+            {
+                "id": 14,
+                "correct": "A",
+                "type": "Q"
+            },
+            {
+                "id": 15,
+                "correct": "A",
+                "type": "M"
+            }
+        ]
+    },
+    {
+        "id": "1797567960",
+        "name": "10-A sinf 2 chorak chsb",
+        "password": "",
+        "visible": true,
+        "test_file": "static/uploads/test_1797567960_INF_10-sinfU_ORIGINAL_2-ChSB_uz.pdf",
+        "score_values": {
+            "B": 2.0,
+            "Q": 2.4,
+            "M": 5.0
+        },
+        "questions": [
+            {
+                "id": 1,
+                "correct": "B",
+                "type": "B"
+            },
+            {
+                "id": 2,
+                "correct": "A",
+                "type": "Q"
+            },
+            {
+                "id": 3,
+                "correct": "C",
+                "type": "Q"
+            },
+            {
+                "id": 4,
+                "correct": "A",
+                "type": "Q"
+            },
+            {
+                "id": 5,
+                "correct": "B",
+                "type": "Q"
+            },
+            {
+                "id": 6,
+                "correct": "B",
+                "type": "Q"
+            },
+            {
+                "id": 7,
+                "correct": "D",
+                "type": "B"
+            },
+            {
+                "id": 8,
+                "correct": "A",
+                "type": "B"
+            },
+            {
+                "id": 9,
+                "correct": "B",
+                "type": "Q"
+            },
+            {
+                "id": 10,
+                "correct": "C",
+                "type": "M"
+            },
+            {
+                "id": 11,
+                "correct": "A",
+                "type": "Q"
+            },
+            {
+                "id": 12,
+                "correct": "C",
+                "type": "Q"
+            },
+            {
+                "id": 13,
+                "correct": "B",
+                "type": "Q"
+            },
+            {
+                "id": 14,
+                "correct": "C",
+                "type": "Q"
+            },
+            {
+                "id": 15,
+                "correct": "D",
+                "type": "M"
+            }
+        ]
+    }
+]
